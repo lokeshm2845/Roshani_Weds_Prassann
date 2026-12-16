@@ -28,7 +28,7 @@
 
   function setPlaying(on) { musicBtn.classList.toggle("playing", on); }
   function playMusic() {
-    if (musicMissing) { toast("🎵 assets/music/tum-ho-toh.mp3 फाईल जोडा"); return; }
+    if (musicMissing) { toast("🎵 assets/music/jashn-e-bahara.mp3 फाईल जोडा"); return; }
     const p = audio.play();
     if (p && p.then) p.then(() => setPlaying(true)).catch(() => setPlaying(false));
   }

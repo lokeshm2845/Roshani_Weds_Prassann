@@ -11,7 +11,7 @@ style.css               design and animations
 script.js               opening, music, countdown, gallery, petals
 vercel.json             Vercel settings (caching and security headers)
 assets/images/          couple photos, Ganesh, kalash, og-preview.jpg (share image)
-assets/music/           tum-ho-toh.mp3 (starts at 3:34)
+assets/music/           jashn-e-bahara.mp3 (Jashn-e-Bahara, Jodhaa Akbar, starts at 0:20)
 ```
 
 ## Run locally
