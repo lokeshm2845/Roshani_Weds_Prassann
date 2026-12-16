@@ -372,6 +372,9 @@ body.ready .dock { transform: translate(-50%, 0); }
 }
 .event:hover { transform: translateY(-6px); }
 .event::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 7px; }
+.mehndi::before { background: linear-gradient(#66bb6a, #1b5e20); }
+.mehndi { background: linear-gradient(135deg, #f1f8e9, #dcedc8); }
+.mehndi h3 { color: #2e7d32; }
 .haldi::before { background: linear-gradient(#ffeb3b, #ff9800); }
 .vivah::before { background: linear-gradient(#e53935, var(--maroon)); }
 .haldi { background: linear-gradient(135deg, #fffde7, #fff3c4); }
