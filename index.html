@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>रोशनी ❤ प्रसन्न | शुभविवाह निमंत्रण</title>
+  <meta name="description" content="चि.सौ.कां. रोशनी आणि चि. प्रसन्न यांचा शुभमंगल विवाह सोहळा — शुक्रवार, दि. १/१/२०२७, स्टँ. टा. सकाळी ११.०४ वाजता, पिंपळी, ता. अमळनेर, जि. जळगांव." />
+  <meta name="theme-color" content="#5c0a12" />
+  <meta property="og:title" content="रोशनी ❤ प्रसन्न — शुभविवाह निमंत्रण" />
+  <meta property="og:description" content="शुक्रवार, दि. १/१/२०२७ | सकाळी ११.०४ वाजता | पिंपळी, ता. अमळनेर" />
+  <!-- If your Vercel URL differs, replace https://roshani-weds-prasanna.vercel.app below -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="mr_IN" />
+  <meta property="og:url" content="https://roshani-weds-prasanna.vercel.app/" />
+  <meta property="og:image" content="https://roshani-weds-prasanna.vercel.app/assets/images/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="रोशनी आणि प्रसन्न" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="रोशनी ❤ प्रसन्न — शुभविवाह निमंत्रण" />
+  <meta name="twitter:image" content="https://roshani-weds-prasanna.vercel.app/assets/images/og-preview.jpg" />
+  <link rel="icon" type="image/png" href="assets/images/kalash.png" />
+  <link rel="apple-touch-icon" href="assets/images/kalash.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Tiro+Devanagari+Marathi:ital@0;1&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/images/couple-portrait.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/images/couple-walk.jpg" />
+  <link rel="preload" as="image" href="assets/images/ganesh.webp" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ OPENING GATE ============ -->
+  <div id="gate" aria-label="निमंत्रण उघडा">
+    <div class="gate-half gh-left" aria-hidden="true"></div>
+    <div class="gate-half gh-right" aria-hidden="true"></div>
+    <div class="toran" aria-hidden="true"></div>
+    <div class="ganesh-medallion corner-ganesh">
+      <img src="assets/images/ganesh.webp" alt="श्री गणेश" />
+    </div>
+    <div class="gate-card">
+      <div class="card-inner">
+        <p class="gate-small">॥ श्री गणेशाय नमः ॥</p>
+        <p class="gate-label">शुभविवाह</p>
+        <h1 class="gate-names"><span>रोशनी</span><em>&amp;</em><span>प्रसन्न</span></h1>
+        <div class="gate-rule"><i></i><img src="assets/images/kalash.png" alt="" /><i></i></div>
+        <p class="gate-date">शुक्रवार, दि. १/१/२०२७ · सकाळी ११.०४ वाजता</p>
+        <p class="gate-sub">आपणांस स्नेह निमंत्रण</p>
+        <button id="openBtn" class="btn-gold pulse"><span>निमंत्रण उघडा</span></button>
+        <p class="gate-hint">🎵 संगीतासह अनुभवा</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- floating effects -->
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <!-- music -->
+  <audio id="bgm" loop preload="auto">
+    <source src="assets/music/tum-ho-toh.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="musicBtn" class="music-btn" aria-label="संगीत चालू / बंद" title="तुम हो तो — सैयारा">
+    <span class="disc">♪</span>
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- quick nav -->
+  <nav class="dock" aria-label="विभाग">
+    <a href="#home"><span>🏠</span>मुख्य</a>
+    <a href="#couple"><span>💑</span>वधू-वर</a>
+    <a href="#events"><span>🪔</span>कार्यक्रम</a>
+    <a href="#venue"><span>📍</span>स्थळ</a>
+    <a href="#hosts"><span>🙏</span>निमंत्रक</a>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="rays"></div>
+      </div>
+      <div class="ganesh-medallion hero-ganesh reveal">
+        <img src="assets/images/ganesh.webp" alt="श्री गणेश" />
+      </div>
+
+      <div class="card-frame reveal">
+        <span class="cf cf1"></span><span class="cf cf2"></span><span class="cf cf3"></span><span class="cf cf4"></span>
+        <p class="invocation">॥ श्री गणेशाय नमः ॥<br />॥ श्री कुलस्वामिनी चामुंडा माता प्रसन्न ॥</p>
+        <p class="shloka">वक्रतुंड महाकाय सूर्यकोटी समप्रभः ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+
+        <h2 class="shubh"><span>शुभविवाह</span></h2>
+
+        <div class="hero-names">
+          <div class="hn">
+            <small>चि.सौ.कां.</small>
+            <strong class="shimmer">रोशनी</strong>
+            <span class="deg">B. Tech. (E &amp; TC)</span>
+          </div>
+          <div class="hn-mid">
+            <img src="assets/images/kalash.png" alt="" />
+          </div>
+          <div class="hn">
+            <small>चि.</small>
+            <strong class="shimmer">प्रसन्न</strong>
+            <span class="deg">B. E. (Electrical)</span>
+          </div>
+        </div>
+
+        <div class="hero-date">
+          <span>शुक्रवार</span>
+          <b>१ जानेवारी २०२७</b>
+          <span>स्टँ. टा. सकाळी ११.०४ वाजता</span>
+        </div>
+        <p class="hero-place">📍 पिंपळी, ता. अमळनेर, जि. जळगांव</p>
+      </div>
+
+      <a href="#couple" class="scroll-cue" aria-label="खाली सरका">
+        <span>खाली सरका</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- ============ COUPLE PHOTO ============ -->
+    <section id="couple" class="section light">
+      <div class="title-block reveal">
+        <span class="eyebrow">सात जन्मांचे नाते</span>
+        <h2 class="sec-title">वधू <span class="amp">❤</span> वर</h2>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+
+      <div class="photo-stage reveal">
+        <div class="photo-frame">
+          <div class="frame-glow"></div>
+          <img src="assets/images/couple-hug.jpg" alt="रोशनी आणि प्रसन्न" loading="lazy" />
+          <div class="corner c1"></div><div class="corner c2"></div>
+          <div class="corner c3"></div><div class="corner c4"></div>
+        </div>
+        <div class="photo-tag">#रोशनी_प्रसन्न</div>
+      </div>
+
+      <blockquote class="poem reveal">
+        <p>पाऊस क्षणाचा पण गारवा कायमचा ।</p>
+        <p>भेट क्षणाची पण मैत्री दोन जीवांची ॥</p>
+        <p>मुहूर्त क्षणाचा पण नाती आयुष्याची ।</p>
+        <p>आपला सहभागही क्षणाचा पण आशीर्वाद कायमचा ॥</p>
+      </blockquote>
+
+      <div class="cards2">
+        <article class="person-card reveal">
+          <div class="badge">वधू</div>
+          <h3>चि.सौ.कां. रोशनी</h3>
+          <p class="qual">B. Tech. (E &amp; TC)</p>
+          <div class="mini-div"></div>
+          <p>स्व. बापुसो. सुदाम बुधा चव्हाण यांची नात</p>
+          <p>सौ. उषा व श्री. पुरुषोत्तम सुदाम चव्हाण यांची <b>द्वितीय सुकन्या</b></p>
+          <p class="addr">📍 रा. पिंपळी, ता. अमळनेर, जि. जळगांव</p>
+        </article>
+
+        <div class="sang reveal"><span>…संग…</span></div>
+
+        <article class="person-card reveal">
+          <div class="badge">वर</div>
+          <h3>चि. प्रसन्न</h3>
+          <p class="qual">B. E. (Electrical)</p>
+          <div class="mini-div"></div>
+          <p>श्री. दादासो. सोमा नामदेव माळी यांचे नातु</p>
+          <p>सौ. कविता व श्री. अशोक सोमा माळी यांचे <b>सुपुत्र</b></p>
+          <p class="addr">📍 रा. अमळनेर, (जि. जळगांव)</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section cream">
+      <div class="title-block reveal">
+        <span class="eyebrow">आठवणींचे क्षण</span>
+        <h2 class="sec-title">छायाचित्रे</h2>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+      <div class="gallery">
+        <figure class="g-item reveal" data-full="assets/images/couple-portrait.jpg">
+          <img src="assets/images/couple-portrait.jpg" alt="रोशनी आणि प्रसन्न" loading="lazy" />
+        </figure>
+        <figure class="g-item g-tall reveal" data-full="assets/images/couple-hug.jpg">
+          <img src="assets/images/couple-hug.jpg" alt="रोशनी आणि प्रसन्न" loading="lazy" />
+        </figure>
+        <figure class="g-item reveal" data-full="assets/images/couple-walk.jpg">
+          <img src="assets/images/couple-walk.jpg" alt="रोशनी आणि प्रसन्न" loading="lazy" />
+        </figure>
+      </div>
+      <p class="g-hint reveal">फोटो मोठा पाहण्यासाठी टॅप करा</p>
+    </section>
+
+    <!-- ============ INVITATION ============ -->
+    <section id="invite" class="section maroon">
+      <div class="scroll-card reveal">
+        <div class="sc-top"></div>
+        <div class="sc-body">
+          <h2 class="script-title">स्नेह निमंत्रण</h2>
+          <p class="sm">श्री.रा.रा. ____________________</p>
+          <p>स. न. वि. वि. आमच्या येथे श्री कुलस्वामिनी मातेच्या कृपेने…</p>
+          <p class="big">चि.सौ.कां. <b>रोशनी</b> <span>संग</span> चि. <b>प्रसन्न</b></p>
+          <p class="ribbon">॥ यांचा शुभमंगल विवाह सोहळा ॥</p>
+          <p>मिती <b>मार्गशीर्ष कृष्ण ९, शके १९४८</b>, शुक्रवार, दि. <b>१/१/२०२७</b> रोजी,<br />
+            स्टँ. टा. सकाळी <b>११.०४ वाजता</b> या शुभमुहूर्तावर करण्याचे योजिले आहे.</p>
+          <p>तरी या शुभमंगल प्रसंगी आपण सहकुटुंब, सहपरिवार, इष्टमित्रांसह उपस्थित राहून वधू-वरास शुभाशिर्वाद द्यावेत, हि नम्र विनंती.</p>
+        </div>
+        <div class="sc-bottom"></div>
+      </div>
+    </section>
+
+    <!-- ============ COUNTDOWN ============ -->
+    <section id="countdown" class="section light center">
+      <div class="title-block reveal">
+        <span class="eyebrow">शुभमुहूर्ताची प्रतीक्षा</span>
+        <h2 class="sec-title">उरलेला काळ</h2>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+      <div class="countdown reveal" id="cd">
+        <div class="cd-box"><b id="cd-d">००</b><span>दिवस</span></div>
+        <div class="cd-box"><b id="cd-h">००</b><span>तास</span></div>
+        <div class="cd-box"><b id="cd-m">००</b><span>मिनिटे</span></div>
+        <div class="cd-box"><b id="cd-s">००</b><span>सेकंद</span></div>
+      </div>
+      <p class="cd-note reveal" id="cd-note">शुक्रवार, दि. १/१/२०२७ · सकाळी ११.०४ वाजता</p>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section id="events" class="section cream">
+      <div class="title-block reveal">
+        <span class="eyebrow">मंगल कार्यक्रम</span>
+        <h2 class="sec-title">कार्यक्रम पत्रिका</h2>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+
+      <div class="timeline">
+        <article class="event haldi reveal">
+          <div class="ev-icon">🌼</div>
+          <div class="ev-body">
+            <h3>हळद</h3>
+            <p class="ev-date">गुरुवार, दि. ३१/१२/२०२६</p>
+            <p class="ev-time">⏰ सायं. ४.०० वाजता</p>
+            <p class="ev-place">🏡 राहत्या घरी — पिंपळी, ता. अमळनेर, जि. जळगांव</p>
+            <a class="btn-line" target="_blank" rel="noopener"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B9%E0%A4%B3%E0%A4%A6%20-%20%E0%A4%B0%E0%A5%8B%E0%A4%B6%E0%A4%A8%E0%A5%80%20%26%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8&dates=20261231T103000Z/20261231T143000Z&location=Pimpli%20Pr.%20Jalod%2C%20Amalner%2C%20Jalgaon%2C%20Maharashtra">📅 कॅलेंडरमध्ये जोडा</a>
+          </div>
+        </article>
+
+        <article class="event vivah reveal">
+          <div class="ev-icon">💍</div>
+          <div class="ev-body">
+            <h3>शुभविवाह</h3>
+            <p class="ev-date">शुक्रवार, दि. १/१/२०२७</p>
+            <p class="ev-time">⏰ स्टँ. टा. सकाळी ११.०४ वाजता</p>
+            <p class="ev-tithi">मिती मार्गशीर्ष कृष्ण ९, शके १९४८</p>
+            <p class="ev-place">🛕 विवाह स्थळ — पिंपळी, ता. अमळनेर, जि. जळगांव</p>
+            <a class="btn-line" target="_blank" rel="noopener"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20-%20%E0%A4%B0%E0%A5%8B%E0%A4%B6%E0%A4%A8%E0%A5%80%20%26%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A8&dates=20270101T053400Z/20270101T093400Z&location=Pimpli%20Pr.%20Jalod%2C%20Amalner%2C%20Jalgaon%2C%20Maharashtra">📅 कॅलेंडरमध्ये जोडा</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ VENUE ============ -->
+    <section id="venue" class="section maroon">
+      <div class="title-block reveal on-dark">
+        <span class="eyebrow">विवाह स्थळ</span>
+        <h2 class="sec-title">पिंपळी</h2>
+        <p class="venue-sub">ता. अमळनेर, जि. जळगांव, महाराष्ट्र</p>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+
+      <div class="map-card reveal">
+        <div class="map-head">
+          <span class="pin">📍</span>
+          <div>
+            <b>पिंपळी प्र. जळोद, महाराष्ट्र</b>
+            <small>Pimpli Pr. Jalod, Tal. Amalner, Dist. Jalgaon</small>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe title="विवाह स्थळ नकाशा" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+                  src="https://www.google.com/maps?q=21.1126578,75.1341064&z=15&output=embed"></iframe>
+        </div>
+        <div class="map-actions">
+          <a class="btn-gold" href="https://maps.app.goo.gl/ysUzWH74JAa6qZy76" target="_blank" rel="noopener">🧭 मार्गदर्शन मिळवा</a>
+          <a class="btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=21.1126578,75.1341064" target="_blank" rel="noopener">🚗 दिशा दाखवा</a>
+          <button class="btn-outline" id="shareBtn" type="button">📤 निमंत्रण शेअर करा</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOSTS ============ -->
+    <section id="hosts" class="section light">
+      <div class="title-block reveal">
+        <span class="eyebrow">आपले स्वागतोत्सुक</span>
+        <h2 class="sec-title">निमंत्रक</h2>
+        <div class="divider"><i></i><b>✿</b><i></i></div>
+      </div>
+      <div class="host-card reveal">
+        <div class="host-grid">
+          <p>श्री. पुरुषोत्तम सुदाम चव्हाण</p>
+          <p>सौ. उषाबाई पुरुषोत्तम चव्हाण</p>
+          <p>श्री. गुलाबराव पुंडलिक चव्हाण</p>
+          <p>सौ. सुनिताबाई गुलाबराव चव्हाण</p>
+        </div>
+        <p class="host-solo">चि. हर्षल पुरुषोत्तम चव्हाण</p>
+        <div class="phones">
+          <a href="tel:+919403570127" class="phone">📞 ९४०३५७०१२७</a>
+          <a href="tel:+919022872488" class="phone">📞 ९०२२८७२४८८</a>
+        </div>
+      </div>
+
+      <div class="kids reveal">
+        <div class="kid-banner pink">आमच्या मावशीच्या लग्नाला यायचं हं !</div>
+        <p>चि. विराज, उत्कर्ष (शिव), प्रांशी, जियांन (शंभु)</p>
+        <div class="kid-banner green">आमच्या ताईच्या लग्नाला यायचं हं !</div>
+        <p>चि. भाविक, वंश, पुष्पक, तन्मय, चिन्मय, वृषभ, कु. प्रिती, रश्मी</p>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="mandala m3" aria-hidden="true"></div>
+      <h2 class="kurya">॥ कुर्यात् सदा मंगलम् !! ॥</h2>
+      <p class="f-names">रोशनी <span>❤</span> प्रसन्न</p>
+      <p class="f-date">०१ · ०१ · २०२७</p>
+      <p class="f-msg">वडिलांच्या विनंतीस मान देवून शुभकार्यास अगत्य येण्याचे करावे, हि नम्र विनंती.</p>
+      <p class="f-tag">॥ समस्त चव्हाण परिवार, पिंपळी ॥</p>
+      <p class="f-hash">#RoshaniWedsPrasanna</p>
+    </footer>
+  </main>
+
+  <div id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="बंद करा">✕</button>
+    <button class="lb-nav lb-prev" aria-label="मागील">‹</button>
+    <img alt="रोशनी आणि प्रसन्न" />
+    <button class="lb-nav lb-next" aria-label="पुढील">›</button>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>

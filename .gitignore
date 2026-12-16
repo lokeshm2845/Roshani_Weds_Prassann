@@ -1,0 +1,13 @@
+# local tools / editor
+.claude/
+.vscode/
+.idea/
+.vercel/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# logs
+*.log
